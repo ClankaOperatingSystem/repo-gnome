@@ -1,1 +1,1 @@
-https://github.com/ClankaOperatingSystem/gnome-site/releases/download/v0.1.0/gnome_site-0.1.0-py3-none-any.whl#sha256=cee46eb334bce6e20bc8d55fc1b62218a3c27cbb86a6f82e1f6a7402862eee48
+https://github.com/ClankaOperatingSystem/gnome-site/releases/download/v0.1.1/gnome_site-0.1.1-py3-none-any.whl#sha256=e955e8d2d1e673c403859f2683929de973dcf9945eba821bfb90b46f6489c5e7
