@@ -59,6 +59,41 @@ CASE_NAME = re.compile(r"^(clean|seeded)-(\d\d)-[a-z0-9-]+\.md$")
 ID = re.compile(r"^[A-Z]+-\d+$")
 
 
+#: The value a policy header takes for each field it leaves out, by the
+#: subject its evidence names, as bugflow's docs/policy-package.md gives
+#: them (bugflow v0.0.39 and later). A checked policy's model_class is
+#: none whatever its subject.
+_PARTS = "title, description, commit messages or file paths"
+HEADER_DEFAULTS = {
+    "pull-request/description": ("medium", "title or description", "yes", "no"),
+    "pull-request/scope": ("medium", _PARTS, "yes", "no"),
+    "pull-request/commits": ("large", "commit summaries", "yes", "no"),
+    "pull-request/patches": (
+        "medium",
+        "title, description, commit messages, file paths or patches",
+        "yes",
+        "yes",
+    ),
+    "document/file": ("medium", "document", "yes", "no"),
+    "document/glossary": ("large", "document", "yes", "no"),
+    "scope/canon": ("large", "document", "yes", "no"),
+}
+DEFAULTED_FIELDS = ("model_class", "quotable_name", "graded", "quotes_code")
+
+
+def with_defaults(policy: dict) -> dict:
+    """The policy with each field its header leaves out set to the
+    default for its evidence."""
+    evidence = policy.get("evidence", "")
+    subject = evidence if "/" in evidence else f"pull-request/{evidence}"
+    values = dict(zip(DEFAULTED_FIELDS, HEADER_DEFAULTS.get(subject, ())))
+    if policy.get("implemented") == "check":
+        values["model_class"] = "none"
+    for field, value in values.items():
+        policy.setdefault(field, value)
+    return policy
+
+
 def header_of(text: str) -> tuple[list[tuple[str, str]], str]:
     """The header's key-value lines in order, and the text after the
     three dashes."""
@@ -85,7 +120,7 @@ def policy_of(path: Path) -> dict:
     instructions, separator, notes = rest.partition("\n=== calibration\n")
     policy["instructions"] = instructions
     policy["notes"] = notes if separator else None
-    return policy
+    return with_defaults(policy)
 
 
 def case_of(path: Path) -> dict:

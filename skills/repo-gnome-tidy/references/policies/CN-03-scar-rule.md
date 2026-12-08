@@ -3,9 +3,6 @@ subject: canon
 summary: A prohibition is as wide as the rule it belongs to, not one past incident
 model_class: large
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-4 scar rule
 ---

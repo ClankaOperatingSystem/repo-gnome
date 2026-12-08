@@ -1,11 +1,7 @@
 policy_id: CN-07
 subject: canon
 summary: A rule is stated plainly, not framed as somebody's words
-model_class: none
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 implemented: check
 clause: CANON-8 quoted authority
