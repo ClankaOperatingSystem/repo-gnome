@@ -51,6 +51,9 @@ alone:
 `doctrine/` and `policies/` are the originals. After a change in
 either, run `make skills`, which writes the skill's copy in its
 `references/`; the tests fail if the copy is out of date.
+Once per clone, `make hooks` points Git's hooks at `.githooks/`,
+whose `pre-commit` hook runs `make skills` and stages what it writes,
+so a commit carries the copies up to date.
 
 ## Checks
 
