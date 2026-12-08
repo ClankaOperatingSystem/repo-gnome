@@ -1,0 +1,11 @@
+#!/bin/sh
+# Rewrite the copies that make skills makes from doctrine/ and
+# policies/, and stage them, so that a commit never carries a stale
+# copy. make hooks points core.hooksPath here.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+make -s skills >/dev/null
+git add -A -- skills/*/references
+if [ -f stocktake/reviewer.md ]; then
+    git add -- stocktake/reviewer.md
+fi
