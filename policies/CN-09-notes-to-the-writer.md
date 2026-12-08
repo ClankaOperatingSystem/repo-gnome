@@ -3,9 +3,6 @@ subject: canon
 summary: A document addresses its reader, not whoever tends it next
 model_class: large
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-10 notes to the writer
 ---

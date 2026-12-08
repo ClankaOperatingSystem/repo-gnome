@@ -1,11 +1,7 @@
 policy_id: CN-10
 subject: canon
 summary: A rule with cases is a table of cases, not a rule and its exceptions
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-11 layered carve-outs
 ---

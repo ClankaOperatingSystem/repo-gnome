@@ -1,11 +1,7 @@
 policy_id: CN-11
 subject: documents
 summary: A word is defined in its home, and other documents use it or link to it
-model_class: large
 evidence: document/glossary
-quotable_name: document
-graded: yes
-quotes_code: no
 clause: CANON-12 a word defined away from its home
 ---
 You assess the documents a pull request changes against clause CANON-12

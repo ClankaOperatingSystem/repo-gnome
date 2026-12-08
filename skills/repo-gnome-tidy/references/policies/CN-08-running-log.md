@@ -1,11 +1,7 @@
 policy_id: CN-08
 subject: canon
 summary: A page says where its records are, and does not summarise each one
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-9 running log
 ---

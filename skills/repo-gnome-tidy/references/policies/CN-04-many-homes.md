@@ -1,11 +1,7 @@
 policy_id: CN-04
 subject: canon
 summary: Each rule has one home, and other documents link to it
-model_class: large
 evidence: scope/canon
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-5 same rule, many homes
 ---

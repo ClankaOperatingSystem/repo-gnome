@@ -1,11 +1,7 @@
 policy_id: CN-06
 subject: canon
 summary: Canon says what a thing is; where work stands is a task
-model_class: none
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 implemented: check
 clause: CANON-7 status in canon

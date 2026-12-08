@@ -1,11 +1,7 @@
 policy_id: CN-01
 subject: canon
 summary: A rule is stated without who decided it or when
-model_class: none
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 implemented: check
 clause: CANON-2 dated ruling

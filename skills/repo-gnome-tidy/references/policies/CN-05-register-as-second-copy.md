@@ -1,11 +1,7 @@
 policy_id: CN-05
 subject: canon
 summary: A register of rules holds ids, homes and checks, not the rules again
-model_class: medium
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-6 register as a second copy
 ---

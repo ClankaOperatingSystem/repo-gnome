@@ -3,9 +3,6 @@ subject: canon
 summary: A rule is stated positively, not as the negation of an unmentioned proposal
 model_class: large
 evidence: document/file
-quotable_name: document
-graded: yes
-quotes_code: no
 ceiling: warn
 clause: CANON-3 ghost of the alternative
 ---
